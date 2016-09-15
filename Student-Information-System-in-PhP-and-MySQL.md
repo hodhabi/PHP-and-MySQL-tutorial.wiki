@@ -6,7 +6,7 @@ This project aims to help you in developing basic PHP and MySQL knowledge and sk
 
 You are required to develop a student information system with the following features:
 
-1. A secure admin login to allow with the following features:
+## 1. A secure admin login to allow with the following features:
 
 * Adding a new student
 * Adding a new faculty
@@ -15,12 +15,12 @@ You are required to develop a student information system with the following feat
 * Entering students marks for a given course/CRN and converting marks to grades
 * Printing student transcript and calculating GPA
 
-2. Secure faculty login with the following feature
+## 2. Secure faculty login with the following feature
 
 * Printing class roster
 * Entering course grade
 
-3. Secure student login with the following features:
+## 3. Secure student login with the following features:
 
 * Printing transcript.
 
