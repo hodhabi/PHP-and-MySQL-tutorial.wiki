@@ -9,7 +9,9 @@ The above connects to MySQL database using four parameters and stores the connec
 ## Validate database connection
 
 `if ($conn->connect_error) {`
+
     `die("Connection failed: " . $conn->connect_error);`
+
 `} `
 
 The above code through an exception (message), if the connection can not be completed.
@@ -17,6 +19,7 @@ The above code through an exception (message), if the connection can not be comp
 ## Executive SQL statement
 
 `$sql = "SELECT id, firstname, lastname FROM MyGuests";`
+
 `$result = $conn->query($sql);`
 
 To execute an SQL statement, you need first to store the statement in a string variable and then use $result = $conn->query($sql) to execute it, store the outcome in a variable (object) $result.   Of course you may decide to use different names for the variables.
@@ -48,6 +51,7 @@ The above while loop goes through the results of the SQL statement and store eac
 ## Closing Database connection:
 
 `$conn->close();`
+
 Closing the database connection is simple.  You need only to use the above statement.
 
 
@@ -61,6 +65,7 @@ The above code passes two variables to the php page page2.php.  the variables ar
 ## Process passed variable in the receiving page
 
 `echo $_GET['id']; 
+
 `echo $_GET['tom']; 
 
 The above code is used in page2.php to process the variable received through URL.   The object $_GET[‘variablename’] is used to retrieve the values of the variable.
