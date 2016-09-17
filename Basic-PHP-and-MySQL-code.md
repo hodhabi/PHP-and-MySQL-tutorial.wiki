@@ -2,7 +2,7 @@
 
 ## Connecting to a MySQL database
 
-$conn = new mysqli($servername, $username, $password, $dbname);
+`$conn = new mysqli($servername, $username, $password, $dbname);`
 
 The above connects to MySQL database using four parameters and stores the connection in the variable (object) $conn.   
 
