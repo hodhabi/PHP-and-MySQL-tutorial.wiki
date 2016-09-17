@@ -24,9 +24,13 @@ To execute an SQL statement, you need first to store the statement in a string v
 ## Checking number of records
 
 `if ($result->num_rows > 0) {`
+
           `//here you add the process`
+
 `} else {`
+
     `echo "0 results";`
+
 `}`
 
 The above code is used to ensure that the result of the SQL statement contains at least one record.  In case the result is not empty, then you go record by record and process the data.
