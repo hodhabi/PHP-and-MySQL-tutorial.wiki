@@ -102,8 +102,11 @@ Create a form with user name and password.
 `<form action="login.php" method="post">`
 
 `<div class="form-group">`
+
 `<input class="form-control" id="name" name="username" placeholder="username" type="text">`
+
 `<input class="form-control" id="password" name="password" placeholder="**********" type="password">`
+
 `<input class="btn btn-default" name="submit" type="submit" value=" Login ">`
 
 `</div>`
